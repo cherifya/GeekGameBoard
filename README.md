@@ -1,3 +1,5 @@
+
+
 #GeekGameBoard
 
 **Originally by [Jens Alfke](http://mooseyard.lighthouseapp.com/projects/23201/home)**  
@@ -70,7 +72,7 @@ NSObject
 
 ####Related Information
 
-* Apple's original GeekGameBoard sample code
+* [Apple's original GeekGameBoard sample code](http://developer.apple.com/samplecode/GeekGameBoard/)
 * Core Animation Programming Guide
 * Quartz 2D Programming Guide: Creating Images
 * Quartz 2D Programming Guide: Patterns
